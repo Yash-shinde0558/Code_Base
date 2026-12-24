@@ -41,5 +41,5 @@ public class reverseString{
       System.out.print(nums[i] + " ");
     }
     
-    }
+  }
 }
