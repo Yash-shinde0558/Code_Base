@@ -1,43 +1,24 @@
-import java.util.Scanner;
+public class newStart{
 
-public class newStart {
+    public static void main(String[]args){
 
-    public static void main(String []args) {
+        String str1 = "naman";
+        String str2 = "";
 
+        for(int i=str1.length()-1; i>=0 ; i--){
 
-        Scanner sc = new Scanner(System.in);
-
-        String nums[] = new String[6];
+            str2 = str2 + str1.charAt(i);
         
-        System.out.print("Enter the elements : ");
-        for(int i=0; i<nums.length; i++){
-            nums[i] = sc.next();
         }
 
-        System.out.print("Normal String Elements : ");
-        for(int i=0; i<nums.length; i++){
-            System.out.print(nums[i] + " ");
+        if(str1.equals(str2)){
+
+            System.out.println("String is Palindrome");
+
+        }else{
+
+            System.out.println("String is not Palindrome");
+
         }
-
-        int left = 0;
-        int right = nums.length-1;
-
-        while(left <= right){
-            
-            String temp = nums[left];
-            nums[left] = nums[right];
-            nums[right] = temp;
-            left++;
-            right--;
-        }
-
-        System.out.println();
-
-        System.out.print("Reverse Elements are : ");
-        for(int i=0; i<nums.length; i++){
-            System.out.print(nums[i] + " ");
-        }
-
     }
-    
 }

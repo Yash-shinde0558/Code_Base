@@ -1,56 +1,24 @@
-public class palindromeString {
-    
-    public static void main(String [] args) {
+import java.util.Scanner;
 
-    
-        String s = "naman";
+public class palindromeString{
 
-        String  rev= "";
+    public static void main(String[]args){
 
-        for(int i= s.length() - 1; i>=0 ; i--){
+        Scanner sc = new Scanner(System.in);
 
-            rev = rev + s.charAt(i);
+        System.out.print("Enter a string : ");
+        String str1 = sc.next();
 
+        String str2 = "";
+
+        for(int i = str1.length()-1; i>=0; i--){
+            str2 = str2 + str1.charAt(i);
         }
 
-
-        if(s.equals(rev)){
-            
-            System.out.println("Stringh is palindrome...");
-
+        if(str1.equals(str2)){
+            System.out.println("String is Palindrome");
         }else{
-
-            System.out.println("String is not palindorme...");
-
+            System.out.println("String is not Palindrome");
         }
-
-
-
-
-
-
-
-
-
-
-
-
-        // String s = "madam";
-        // String rev = "";
-
-        // for(int i = s.length() - 1 ; i>=0 ; i--){
-
-        //     rev = rev + s.charAt(i);
-        // }
-
-        // if(s.equals(rev)){
-
-        //     System.out.println("String is Palindrome");
-        
-        // }else{
-
-        //     System.out.println("String is not Palindrome");
-        // }
-        
     }
 }
